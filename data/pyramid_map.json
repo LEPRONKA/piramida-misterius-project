@@ -1,0 +1,106 @@
+{
+  "start_room": "R1",
+  "goal_room": "R9",
+  "rooms": {
+    "R1": {
+      "name": "Gerbang Piramida",
+      "description": "Titik awal ekspedisi di depan pintu batu raksasa yang mulai terbuka.",
+      "item": null,
+      "type": "Start",
+      "is_dead_end": false,
+      "is_goal": false,
+      "visited": true,
+      "neighbors": ["R2", "R3"]
+    },
+    "R2": {
+      "name": "Aula Firaun",
+      "description": "Simpang tiga megah dengan tiang ukiran dan kilauan koin di lantai.",
+      "item": "Koin Emas",
+      "type": "Harta",
+      "is_dead_end": false,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": ["R1", "R4", "R5"]
+    },
+    "R3": {
+      "name": "Koridor Pasir",
+      "description": "Lorong penghubung yang dipenuhi pasir halus. Bagian jalur terpendek menuju tujuan.",
+      "item": null,
+      "type": "Biasa",
+      "is_dead_end": false,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": ["R1", "R6"]
+    },
+    "R4": {
+      "name": "Ruang Arca",
+      "description": "Ruangan cabang atas dengan deretan patung penjaga kuno.",
+      "item": "Patung Scarab",
+      "type": "Harta",
+      "is_dead_end": false,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": ["R2", "R7"]
+    },
+    "R5": {
+      "name": "Celah Runtuhan",
+      "description": "Jalan buntu akibat batu langit-langit yang runtuh. Ada harta kecil terselip!",
+      "item": "Kalung Tembaga",
+      "type": "Jalan Buntu",
+      "is_dead_end": true,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": ["R2"]
+    },
+    "R6": {
+      "name": "Galeri Hieroglif",
+      "description": "Dinding penuh tulisan kuno yang menceritakan letak ruang harta utama.",
+      "item": "Gulungan Papirus",
+      "type": "Harta",
+      "is_dead_end": false,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": ["R3", "R8"]
+    },
+    "R7": {
+      "name": "Ruang Penjaga",
+      "description": "Jalan buntu tanpa harta karun. Saatnya berlatih backtracking!",
+      "item": null,
+      "type": "Jalan Buntu",
+      "is_dead_end": true,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": ["R4"]
+    },
+    "R8": {
+      "name": "Lorong Bawah Tanah",
+      "description": "Pintu terakhir yang lembap sebelum memasuki Ruang Harta Utama.",
+      "item": null,
+      "type": "Biasa",
+      "is_dead_end": false,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": ["R6", "R9"]
+    },
+    "R9": {
+      "name": "Ruang Harta Utama",
+      "description": "Target kemenangan ekspedisi! Cahaya emas memantul dari seluruh penjuru ruangan.",
+      "item": "Mahkota Firaun",
+      "type": "Tujuan (Goal)",
+      "is_dead_end": false,
+      "is_goal": true,
+      "visited": false,
+      "neighbors": ["R8"]
+    },
+    "R10": {
+      "name": "Kamar Rahasia Tersegel",
+      "description": "Kamar terisolasi tanpa satu pun lorong penghubung (khusus uji BFS gagal).",
+      "item": null,
+      "type": "Terisolasi",
+      "is_dead_end": true,
+      "is_goal": false,
+      "visited": false,
+      "neighbors": []
+    }
+  }
+}
