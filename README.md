@@ -9,9 +9,9 @@ Proyek ini disusun oleh 3 anggota (Program Studi Teknik Informatika — Universi
 
 | Anggota | Nama              | Branch GitHub              | Tanggung Jawab / File                                                                                   |
 | ------- | ----------------- | -------------------------- | ------------------------------------------------------------------------------------------------------- |
-| 1       | Dafa              | `dafa/cli-model`           | `data/pyramid_map.json`, `models/data_model.py`, `main.py`, `README.md`, `tests/test_explorer.py`       |
+| 1       | M Dafa Putra F             | `dafa/cli-model`           | `data/pyramid_map.json`, `models/data_model.py`, `main.py`, `README.md`, `tests/test_explorer.py`       |
 | 2       | Akhdan Azmia Azis | `akhdan/stack-dfs-history` | `models/node.py`, `structures/linked_list.py`, `structures/stack.py`, `tests/test_stack_dfs_history.py` |
-| 3       | Reza              | `reza/graph-bfs-service`   | `structures/queue.py`, `structures/graph.py`, `services/project_service.py`, `tests/test_graph_bfs.py`  |
+| 3       | M Reza Rivaldi              | `reza/graph-bfs-service`   | `structures/queue.py`, `structures/graph.py`, `services/project_service.py`, `tests/test_graph_bfs.py`  |
 
 ## Struktur Data & Algoritma
 
